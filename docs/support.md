@@ -68,8 +68,8 @@ Remove the old "AirPods Switch.app" from /Applications.
 | --- | --- |
 | Bug, unexpected behaviour | [Open an issue](https://github.com/feichti01/homing-releases/issues/new) in this repository |
 | Feature idea | [Open an issue](https://github.com/feichti01/homing-releases/issues/new) and label it "enhancement" |
-| Question in private, or anything involving personal data | E-mail christian@feichti.at |
-| Security vulnerability | E-mail christian@feichti.at with the subject `homing security`. Please do not post it publicly. |
+| Question in private, or anything involving personal data | E-mail office@feichtiq.com |
+| Security vulnerability | E-mail office@feichtiq.com with the subject `homing security`. Please do not post it publicly. |
 
 ## What to include
 

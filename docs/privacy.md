@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy — Homing
 
-**Version 1.0, 5 September 2026**
+**Version 1.1, 10 December 2026**
 
 This policy explains what Homing does with your data. The short version: the
 app collects nothing, sends nothing and stores only your own settings on your
@@ -17,7 +17,7 @@ Datenschutzgesetz, DSG) and Apple's App Store requirements.
 ## 1. Controller
 
 Christian Feichtinger, Wels, Austria
-E-mail: christian@feichti.at
+E-mail: office@feichtiq.com
 
 Homing is a free, open-source, non-commercial utility maintained by a private
 individual. There is no data protection officer, because none is required for
@@ -67,7 +67,7 @@ privacy policy; we receive only what is described here.
 | Downloading the installer from GitHub or browsing this repository | IP address, browser data, GitHub account if signed in | Providing the download; Art. 6(1)(f) GDPR (legitimate interest in distributing the software) | GitHub, Inc. (Microsoft), USA, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement). We do not receive personal data; GitHub shows us only aggregate download counts. |
 | Installing from the Mac App Store | Apple ID, purchase record, optional crash reports and usage statistics if you enabled "Share with app developers" in macOS | Apple's purchase and distribution process; Art. 6(1)(b) GDPR between you and Apple | Apple Inc. / Apple Distribution International Ltd., Ireland, under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). We see anonymised crash and statistics data only if you opted in, and cannot identify you from it. |
 | Opening a GitHub issue | Your GitHub username and everything you write | Answering your request; Art. 6(1)(b) GDPR (support you asked for) and Art. 6(1)(f) | Public on GitHub for as long as the issue exists; you can edit or delete your comments. |
-| Writing to christian@feichti.at | Your e-mail address, name if given, message content | Answering your request; Art. 6(1)(b) and (f) GDPR | Our mailbox, hosted in the EU. Deleted when the matter is closed, at the latest after two years, unless a legal obligation requires longer retention. |
+| Writing to office@feichtiq.com | Your e-mail address, name if given, message content | Answering your request; Art. 6(1)(b) and (f) GDPR | Our mailbox, hosted in the EU. Deleted when the matter is closed, at the latest after two years, unless a legal obligation requires longer retention. |
 
 Both GitHub (via Microsoft) and Apple are certified under the EU-U.S. Data
 Privacy Framework, which the European Commission recognises as providing
@@ -83,7 +83,7 @@ There is nothing to opt in or out of, because the app collects no data. What you
 Under Articles 15 to 22 GDPR you have the right to access, rectification,
 erasure, restriction of processing, data portability and to object. Because the
 app stores nothing about you on our side, these rights apply in practice to
-support correspondence only; write to christian@feichti.at and we will answer
+support correspondence only; write to office@feichtiq.com and we will answer
 within one month.
 
 You can lodge a complaint with the Austrian supervisory authority:

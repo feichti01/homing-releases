@@ -6,7 +6,7 @@ permalink: /privacy-choices/
 
 # Privacy Choices — Homing
 
-**Version 1.0, 5 September 2026**
+**Version 1.1, 10 December 2026**
 
 Homing collects no personal data, uses no tracking, no analytics and no
 advertising, and never connects to the internet. There is therefore nothing to
@@ -60,13 +60,13 @@ Developers**. We cannot identify you from this data either way.
 ## Support requests
 
 If you contacted us by e-mail or opened a GitHub issue, you can ask us to delete
-that correspondence at any time by writing to christian@feichti.at. Public
+that correspondence at any time by writing to office@feichtiq.com. Public
 GitHub issues can be edited or deleted by you directly.
 
 ## Your rights under the GDPR
 
 Access, rectification, erasure, restriction, portability and objection
-(Articles 15 to 22 GDPR): write to christian@feichti.at. You can also complain
+(Articles 15 to 22 GDPR): write to office@feichtiq.com. You can also complain
 to the Austrian data protection authority, the Datenschutzbehörde,
 Barichgasse 40-42, 1030 Wien, dsb@dsb.gv.at.
 

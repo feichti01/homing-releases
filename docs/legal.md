@@ -12,7 +12,7 @@ Homing and this repository are published by:
 
 Christian Feichtinger
 Wels, Upper Austria, Austria
-E-mail: christian@feichti.at
+E-mail: office@feichtiq.com
 
 Purpose: free, non-commercial distribution of the open-source macOS utility
 Homing and its documentation. No advertising, no sales, no paid services.
